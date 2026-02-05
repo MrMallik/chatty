@@ -26,5 +26,8 @@ Before you start you will have to select a role chatty will play. Chatty comes i
 
 
 ## Implementation Notes
+- Have a unified response format interface for all the models
+- Have a middle ware to handle the context or prompt injection such that all the models can provide consistent input to the user queries
+- We might also have to remember what activity the user has been doing so far when the model changes so that context is not lost
 - Chatty will support chatting upto a given limit (rate limiting later on)
 - Chatty will support BYOK
