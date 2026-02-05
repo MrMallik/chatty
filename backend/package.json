@@ -12,6 +12,7 @@
 		"scripts": "pnpm exec tsx --tsconfig=scripts/tsconfig.json"
 	},
 	"dependencies": {
+		"@google/genai": "^1.40.0",
 		"dotenv": "^17.2.3",
 		"fastify": "^5.7.4",
 		"tsx": "^4.21.0",
